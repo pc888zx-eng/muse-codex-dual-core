@@ -24,7 +24,7 @@ MIT — see `LICENSE`.
 
 # muse-codex-dual-core（中文）
 
-Muse 與 Codex 双核协作技能：**Muse 任项目经理＋技术负责人，Codex 任开发工程师。**
+Muse 与 Codex 双核协作技能：**Muse 任项目经理＋技术负责人，Codex 任开发工程师。**
 
 每个代码任务按三档路由——直做、委派 Codex、并行拆分——并配验收清单与编排脚本（端到端测试通过）。公开版不含任何账号、密钥与私人项目信息。
 
