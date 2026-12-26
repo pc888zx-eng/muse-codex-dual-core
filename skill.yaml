@@ -1,0 +1,5 @@
+name: "muse_codex_dual_core"
+title: "Muse + Codex 双核协作"
+description: "Muse 任项目经理与技术负责人、Codex 任开发工程师，按复杂度路由直做/委派/并行，含审查、自动测试、分类重试与验收的开发工作流。"
+category: "Work and knowledge"
+include_in_prompt: true
